@@ -111,7 +111,7 @@ dependencies {
     // patched versions. OkHttp 4.12 keeps the okhttp3 package and the 3.x Java API; every OkHttp method
     // ML Kit calls was checked present with the same signature in 4.12.0 on 2026-09-29.
     constraints {
-        implementation("com.squareup.okhttp3:okhttp:5.5.0") {
+        implementation("com.squareup.okhttp3:okhttp:5.5.1") {
             because("CVE-2021-0341 (fixed in 4.9.2) and CVE-2016-2402 (fixed in 3.1.2) in okhttp 3.0.0 from ML Kit translate")
         }
         implementation("com.squareup.okio:okio:3.18.2") {
@@ -130,16 +130,16 @@ dependencies {
     // Android Lint's own runtime (build tool only, not in the APK). The root build.gradle.kts pins don't
     // reach it, and AGP 9.4.1's lint still pulls in versions with known CVEs.
     constraints {
-        "androidLintTool"("org.bouncycastle:bcprov-jdk18on:1.86") {
+        "androidLintTool"("org.bouncycastle:bcprov-jdk18on:1.87") {
             because("CVE fixes in 1.84 and 1.85 (Dependabot #21, #53, #54); lint has 1.80.2")
         }
-        "androidLintTool"("org.bouncycastle:bcpkix-jdk18on:1.86") {
+        "androidLintTool"("org.bouncycastle:bcpkix-jdk18on:1.87") {
             because("CVE fixed in 1.84 (Dependabot #20); kept in step with bcprov")
         }
-        "androidLintTool"("org.bouncycastle:bcutil-jdk18on:1.86") {
+        "androidLintTool"("org.bouncycastle:bcutil-jdk18on:1.87") {
             because("kept in step with bcprov and bcpkix")
         }
-        "androidLintTool"("org.apache.commons:commons-lang3:3.21.0") {
+        "androidLintTool"("org.apache.commons:commons-lang3:3.22.0") {
             because("CVE fixed in 3.18.0 (Dependabot #10); lint has 3.16.0")
         }
         "androidLintTool"("org.apache.httpcomponents:httpclient:4.5.14") {
