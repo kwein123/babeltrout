@@ -95,7 +95,7 @@ android {
 }
 
 dependencies {
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("com.google.android.material:material:1.14.0")
     implementation("androidx.constraintlayout:constraintlayout:2.2.2")
@@ -114,7 +114,7 @@ dependencies {
         implementation("com.squareup.okhttp3:okhttp:5.5.1") {
             because("CVE-2021-0341 (fixed in 4.9.2) and CVE-2016-2402 (fixed in 3.1.2) in okhttp 3.0.0 from ML Kit translate")
         }
-        implementation("com.squareup.okio:okio:3.18.2") {
+        implementation("com.squareup.okio:okio:3.19.0") {
             because("CVE-2023-3635 in okio 1.6.0 from ML Kit translate (fixed in 1.17.6 / 3.4.0); 3.18.2 matches okhttp 5.5.0")
         }
     }
